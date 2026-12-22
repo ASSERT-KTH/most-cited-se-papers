@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: most-cited-se-papers
+repository-code: https://github.com/ASSERT-KTH/most-cited-se-papers
+authors:
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: report
+  title: Most Cited Papers in Software Engineering 2013-2023
+  authors:
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2025
+  doi: 10.5281/zenodo.14885765
+  url: https://kth.diva-portal.org/smash/get/diva2:1953484/FULLTEXT01.pdf
